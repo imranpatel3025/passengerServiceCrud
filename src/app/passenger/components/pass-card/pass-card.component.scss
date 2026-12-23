@@ -1,0 +1,22 @@
+
+
+.fullNameControl{
+    position: relative;
+
+    &::before{
+        content: '';
+        width: 15px;
+        height: 15px;
+        position: absolute;
+        background-color: red;
+        top: 12px;
+        left: -8px;
+        border-radius: 50%;
+    }
+}
+
+
+.fullNameControl.checkIn::before{
+    background-color: green;
+}
+
